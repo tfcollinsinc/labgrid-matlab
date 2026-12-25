@@ -1,5 +1,7 @@
 # labgrid-matlab
 
+![labgrid-matlab logo](docs/logo.svg)
+
 `matlab.unittest` fixtures and a runner for hardware owned by a
 [labgrid](https://labgrid.readthedocs.io/) coordinator.
 

@@ -1,0 +1,14 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with MATLAB blue -->
+  <circle cx="100" cy="100" r="95" fill="#0072BD"/>
+  
+  <!-- MATLAB 'M' letter -->
+  <path d="M60 140 L60 60 L85 60 L85 100 L115 60 L140 60 L140 140 L115 140 L115 90 L85 140 Z" fill="white" stroke="none"/>
+  
+  <!-- Labgrid bridge connection -->
+  <rect x="80" y="155" width="40" height="15" fill="#D15738" rx="3"/>
+  <text x="100" y="166" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle" font-weight="bold">labgrid</text>
+  
+  <!-- MATLAB text -->
+  <text x="100" y="185" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">MATLAB</text>
+</svg>
