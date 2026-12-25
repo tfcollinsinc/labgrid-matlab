@@ -2,8 +2,8 @@
   <!-- Background circle with MATLAB blue -->
   <circle cx="100" cy="100" r="95" fill="#0072BD"/>
   
-  <!-- MATLAB 'M' letter - simplified clear shape -->
-  <path d="M55 145 L55 55 L75 100 L95 55 L115 100 L135 55 L135 145 Z" fill="white" stroke="none"/>
+  <!-- MATLAB 'M' letter - corrected path -->
+  <path d="M55 145 L55 55 L75 100 L95 55 L115 100 L135 55 L135 145 L55 145" fill="white" stroke="none"/>
   
   <!-- Labgrid bridge connection -->
   <rect x="75" y="160" width="50" height="15" fill="#D15738" rx="3"/>
